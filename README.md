@@ -1,32 +1,106 @@
-[![MasterHead](https://camo.githubusercontent.com/0850a9b90bf720b08cafe764aea52d8cf2cc7048d4f8080297e8988b76bb08b8/68747470733a2f2f7265732e636c6f7564696e6172792e636f6d2f7375706572666f6c696f2f696d6167652f75706c6f61642f76313632303638393937392f36383734373437303733336132663266363932653730363936653639366436373265363336663664326636663732363936373639366536313663373332663633333632663333333332663633333232663633333633333333363333323330363536343635333833323636333036353330363336353634333736343335333733303634363236353333363133313636333332653637363936365f796a756832732e676966)]
-<h1 align="center">Hi 👋, I'm Rahul</h1>
-<h3 align="center">A passionate Web developer and Competitive Programmer from India</h3>
-<img align="right" alt="Coding" width="400" src="https://i.giphy.com/media/26gQt4FJ6gd6DUGFW/giphy.webp">
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=rahulkumar-007&label=Profile%20views&color=0e75b6&style=flat" alt="rahulkumar-007" /> </p>
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:00d4ff,100:00ff88&height=200&section=header&text=Rahul%20Kumar&fontSize=70&fontColor=00d4ff&animation=fadeIn&fontAlignY=38&desc=Web%20Developer%20%7C%20Competitive%20Programmer%20%7C%20Data%20Engineer&descAlignY=55&descAlign=50&descSize=18">
+    <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:00d4ff,100:00ff88&height=200&section=header&text=Rahul%20Kumar&fontSize=70&fontColor=00d4ff&animation=fadeIn&fontAlignY=38&desc=Web%20Developer%20%7C%20Competitive%20Programmer%20%7C%20Data%20Engineer&descAlignY=55&descAlign=50&descSize=18" />
+  </picture>
+</div>
 
-- 🔭 I’m currently working on **Version Control System**
-
-- 🌱 I’m currently learning **Data Engineering**
-
-- 📫 How to reach me **chhonkarrahul1362@gmail.com**
-
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://codepen.io/rahul-chhonkar" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/codepen.svg" alt="rahul-chhonkar" height="30" width="40" /></a>
-<a href="https://dev.to/rahulkumar007" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/devto.svg" alt="rahulkumar007" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/rahul-kumar-5639421b1" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="rahul-kumar-5639421b1" height="30" width="40" /></a>
-<a href="https://stackoverflow.com/users/aspiring_engineer" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/stack-overflow.svg" alt="aspiring_engineer" height="30" width="40" /></a>
-<a href="https://instagram.com/__oye__rahul__" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="__oye__rahul__" height="30" width="40" /></a>
-<a href="https://www.leetcode.com/geek69" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="geek69" height="30" width="40" /></a>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00D4FF&center=true&vCenter=true&random=false&width=600&lines=Hey+%F0%9F%91%8B%2C+I'm+Rahul!;Full-Stack+Web+Developer;Competitive+Programmer;Data+Engineering+Enthusiast;Open+Source+Contributor" alt="Typing SVG" />
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.arduino.cc/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="arduino" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mathworks.com/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/2/21/Matlab_Logo.png" alt="matlab" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> </p>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=rahulkumar-007&style=for-the-badge&label=Profile+Views&color=00d4ff&logo=eye" alt="Profile Views" />
+  <img src="https://img.shields.io/github/followers/rahulkumar-007?style=for-the-badge&logo=github&color=00ff88&label=Followers" alt="Followers" />
+  <img src="https://img.shields.io/github/stars/rahulkumar-007?style=for-the-badge&logo=github&color=ffd700&label=Stars" alt="Stars" />
+</p>
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=rahulkumar-007&show_icons=true&locale=en&layout=compact" alt="rahulkumar-007" /></p>
+---
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=rahulkumar-007&show_icons=true&locale=en" alt="rahulkumar-007" /></p>
+### <picture><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/People/Technologist.png" alt="Technologist" width="30" /></picture> About Me
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=rahulkumar-007&" alt="rahulkumar-007" /></p>
+<table align="center">
+  <tr>
+    <td width="55%" valign="top">
+      <ul>
+        <li>🔭 Currently working on <b>Version Control System</b></li>
+        <li>🌱 Diving deep into <b>Data Engineering</b></li>
+        <li>⚡ Solving <b>DSA</b> problems daily on LeetCode & Codeforces</li>
+        <li>💡 Building cool <b>full-stack</b> projects with modern tech</li>
+        <li>📫 Reach me: <a href="mailto:chhonkarrahul1362@gmail.com"><b>chhonkarrahul1362@gmail.com</b></a></li>
+        <li>⚙️ Exploring <b>System Design</b> & <b>Distributed Systems</b></li>
+      </ul>
+    </td>
+    <td width="45%" align="center">
+      <img src="https://i.giphy.com/media/26gQt4FJ6gd6DUGFW/giphy.webp" alt="Coding" width="320" style="border-radius: 12px;" />
+    </td>
+  </tr>
+</table>
+
+---
+
+### <picture><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Globe%20Showing%20Asia-Australia.png" alt="Globe" width="30" /></picture> Connect with Me
+
+<p align="center">
+  <a href="https://linkedin.com/in/rahul-kumar-5639421b1" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://leetcode.com/geek69" target="_blank"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
+  <a href="https://dev.to/rahulkumar007" target="_blank"><img src="https://img.shields.io/badge/dev.to-0A0A0A?style=for-the-badge&logo=devdotto&logoColor=white" alt="Dev.to" /></a>
+  <a href="https://codepen.io/rahul-chhonkar" target="_blank"><img src="https://img.shields.io/badge/CodePen-000000?style=for-the-badge&logo=codepen&logoColor=white" alt="CodePen" /></a>
+  <a href="https://stackoverflow.com/users/aspiring_engineer" target="_blank"><img src="https://img.shields.io/badge/Stack%20Overflow-FE7A16?style=for-the-badge&logo=stackoverflow&logoColor=white" alt="Stack Overflow" /></a>
+  <a href="https://instagram.com/__oye__rahul__" target="_blank"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+</p>
+
+---
+
+### <picture><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Hammer%20and%20Wrench.png" alt="Tools" width="30" /></picture> Languages & Tools
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,js,c,cpp,python,react,nodejs,express,mongodb,mysql,linux,git,github,arduino,matlab&perline=8&theme=dark" />
+</p>
+
+---
+
+### <picture><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Activities/Party%20Popper.png" alt="Stats" width="30" /></picture> GitHub Analytics
+
+<div align="center">
+  <table>
+    <tr>
+      <td width="50%">
+        <img src="https://github-readme-stats.vercel.app/api?username=rahulkumar-007&show_icons=true&count_private=true&theme=nightowl&hide_border=true&bg_color=0d1117&title_color=00d4ff&icon_color=00ff88&text_color=c9d1d9" alt="GitHub Stats" />
+      </td>
+      <td width="50%">
+        <img src="https://github-readme-stats.vercel.app/api/top-langs?username=rahulkumar-007&show_icons=true&locale=en&layout=compact&theme=nightowl&hide_border=true&bg_color=0d1117&title_color=00d4ff&text_color=c9d1d9" alt="Top Languages" />
+      </td>
+    </tr>
+    <tr>
+      <td colspan="2" align="center">
+        <img src="https://github-readme-streak-stats.herokuapp.com/?user=rahulkumar-007&theme=nightowl&hide_border=true&background=0d1117&stroke=00d4ff&ring=00ff88&fire=ffd700&currStreakLabel=00d4ff&sideLabels=c9d1d9" alt="GitHub Streak" />
+      </td>
+    </tr>
+  </table>
+</div>
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=rahulkumar-007&bg_color=0d1117&color=00d4ff&line=00ff88&point=ffd700&area=true&hide_border=true" />
+    <img src="https://github-readme-activity-graph.vercel.app/graph?username=rahulkumar-007&bg_color=0d1117&color=00d4ff&line=00ff88&point=ffd700&area=true&hide_border=true" alt="Activity Graph" />
+  </picture>
+</div>
+
+---
+
+### <picture><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Activities/Trophy.png" alt="Trophy" width="30" /></picture> Achievements
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=rahulkumar-007&theme=onestar&no-frame=true&no-bg=true&margin-w=15&column=6&title_color=00d4ff&icon_color=00ff88" alt="GitHub Trophies" />
+</p>
+
+---
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:00ff88,50:00d4ff,100:0d1117&height=120&section=footer&text=Thanks%20for%20visiting!&fontSize=24&fontColor=ffffff&animation=twinkling&fontAlignY=70">
+    <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00ff88,50:00d4ff,100:0d1117&height=120&section=footer&text=Thanks%20for%20visiting!&fontSize=24&fontColor=ffffff&animation=twinkling&fontAlignY=70" />
+  </picture>
+</div>
